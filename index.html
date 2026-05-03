@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Periodic Table</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+.table {
+  display: grid;
+  grid-template-columns: repeat(18, 50px);
+  gap: 5px;
+  justify-content: center;
+}
+
+.cell {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+/* Colors */
+.green { background: #2ecc71; }
+.yellow { background: #f1c40f; }
+.blue { background: #3498db; color: white; }
+.light { background: #ecf0f1; }
+
+.blank { visibility: hidden; }
+
+.row-gap {
+  height: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Periodic Table</h2>
+
+<div class="table">
+
+<!-- Row 1 -->
+<div class="cell green">H</div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div>
+<div class="cell green">He</div>
+
+<!-- Row 2 -->
+<div class="cell green">Li</div>
+<div class="cell green">Be</div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blue">B</div>
+<div class="cell blue">C</div>
+<div class="cell blue">N</div>
+<div class="cell blue">O</div>
+<div class="cell blue">F</div>
+<div class="cell blue">Ne</div>
+
+<!-- Row 3 -->
+<div class="cell green">Na</div>
+<div class="cell green">Mg</div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div><div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blank"></div><div class="cell blank"></div>
+<div class="cell blue">Al</div>
+<div class="cell blue">Si</div>
+<div class="cell blue">P</div>
+<div class="cell blue">S</div>
+<div class="cell blue">Cl</div>
+<div class="cell blue">Ar</div>
+
+<!-- Transition metals -->
+<div class="cell green">K</div>
+<div class="cell green">Ca</div>
+<div class="cell yellow">Sc</div>
+<div class="cell yellow">Ti</div>
+<div class="cell yellow">V</div>
+<div class="cell yellow">Cr</div>
+<div class="cell yellow">Mn</div>
+<div class="cell yellow">Fe</div>
+<div class="cell yellow">Co</div>
+<div class="cell yellow">Ni</div>
+<div class="cell yellow">Cu</div>
+<div class="cell yellow">Zn</div>
+<div class="cell blue">Ga</div>
+<div class="cell blue">Ge</div>
+<div class="cell blue">As</div>
+<div class="cell blue">Se</div>
+<div class="cell blue">Br</div>
+<div class="cell blue">Kr</div>
+
+<!-- Row -->
+<div class="cell green">Rb</div>
+<div class="cell green">Sr</div>
+<div class="cell yellow">Y</div>
+<div class="cell yellow">Zr</div>
+<div class="cell yellow">Nb</div>
+<div class="cell yellow">Mo</div>
+<div class="cell yellow">Tc</div>
+<div class="cell yellow">Ru</div>
+<div class="cell yellow">Rh</div>
+<div class="cell yellow">Pd</div>
+<div class="cell yellow">Ag</div>
+<div class="cell yellow">Cd</div>
+<div class="cell blue">In</div>
+<div class="cell blue">Sn</div>
+<div class="cell blue">Sb</div>
+<div class="cell blue">Te</div>
+<div class="cell blue">I</div>
+<div class="cell blue">Xe</div>
+
+<!-- Row -->
+<div class="cell green">Cs</div>
+<div class="cell green">Ba</div>
+<div class="cell yellow">Hf</div>
+<div class="cell yellow">Ta</div>
+<div class="cell yellow">W</div>
+<div class="cell yellow">Re</div>
+<div class="cell yellow">Os</div>
+<div class="cell yellow">Ir</div>
+<div class="cell yellow">Pt</div>
+<div class="cell yellow">Au</div>
+<div class="cell yellow">Hg</div>
+<div class="cell blue">Tl</div>
+<div class="cell blue">Pb</div>
+<div class="cell blue">Bi</div>
+<div class="cell blue">Po</div>
+<div class="cell blue">At</div>
+<div class="cell blue">Rn</div>
+
+</div>
+
+<br><br>
+
+<!-- Lanthanides -->
+<div class="table">
+<div class="cell light">La</div>
+<div class="cell light">Ce</div>
+<div class="cell light">Pr</div>
+<div class="cell light">Nd</div>
+<div class="cell light">Pm</div>
+<div class="cell light">Sm</div>
+<div class="cell light">Eu</div>
+<div class="cell light">Gd</div>
+<div class="cell light">Tb</div>
+<div class="cell light">Dy</div>
+<div class="cell light">Ho</div>
+<div class="cell light">Er</div>
+<div class="cell light">Tm</div>
+<div class="cell light">Yb</div>
+<div class="cell light">Lu</div>
+</div>
+
+<br>
+
+<!-- Actinides -->
+<div class="table">
+<div class="cell light">Ac</div>
+<div class="cell light">Th</div>
+<div class="cell light">Pa</div>
+<div class="cell light">U</div>
+<div class="cell light">Np</div>
+<div class="cell light">Pu</div>
+<div class="cell light">Am</div>
+<div class="cell light">Cm</div>
+<div class="cell light">Bk</div>
+<div class="cell light">Cf</div>
+<div class="cell light">Es</div>
+<div class="cell light">Fm</div>
+<div class="cell light">Md</div>
+<div class="cell light">No</div>
+<div class="cell light">Lr</div>
+</div>
+
+</body>
+</html>
